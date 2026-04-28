@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #111111;
+}
+
+.cabecera {
+    max-width: 1000px;
+    margin: 40px auto 20px auto;
+    padding: 0 20px;
+}
+
+.cabecera__seccion {
+    color: #e5252a;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.cabecera__titulo {
+    font-size: 42px;
+    line-height: 1.1;
+    margin: 0 0 20px 0;
+}
+
+.cabecera__subtitulo {
+    font-size: 22px;
+    line-height: 1.5;
+    color: #555555;
+}
+
+.noticia {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px 40px 20px;
+    background-color: #ffffff;
+}
+
+.noticia__imagen {
+    margin-top: 20px;
+}
+
+.noticia__foto {
+    width: 50%;
+    height: 380px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 0 auto;
+}
+
+.noticia__pie {
+    font-size: 14px;
+    color: #777777;
+    margin-top: 18px;
+
+}
+
+.autor {
+    margin: 30px 0;
+    border-bottom: 1px solid #dddddd;
+    padding-bottom: 20px;
+}
+
+.autor__nombre {
+    font-weight: bold;
+    color: #e5252a;
+    font-size: 18px;
+    margin: 0 0 8px 0;
+}
+
+.autor__datos {
+    color: #666666;
+    margin: 0;
+}
+
+.contenido {
+    max-width: 760px;
+}
+
+.contenido__parrafo {
+    font-size: 22px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.estadisticas {
+    display: flex;
+    gap: 20px;
+    border-top: 1px solid #dddddd;
+    margin-top: 30px;
+    padding-top: 20px;
+}
+
+.estadisticas__dato {
+    font-weight: bold;
+    color: #444444;
+}
